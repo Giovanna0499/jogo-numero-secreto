@@ -49,12 +49,6 @@ as mensagens do jogo.
 
 ------------------------------------------------------------------------
 
-## 📸 Demonstração
-
-👉 (adicione aqui um print da tela ou gif do jogo rodando)
-
-------------------------------------------------------------------------
-
 ## 📌 Melhorias Futuras
 
 -   Adicionar níveis de dificuldade (fácil, médio, difícil).\
