@@ -64,6 +64,4 @@ as mensagens do jogo.
 
 ------------------------------------------------------------------------
 
-## 🧑‍💻 Autor
-
-Desenvolvido por **Giovanna Oliveira** 
+## 🧑‍💻 Desenvolvido por **Giovanna Oliveira** 
